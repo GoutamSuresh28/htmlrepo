@@ -1,0 +1,20 @@
+.details{
+
+font-size: 22px;
+display :flex;
+}
+
+.resume{
+  line-height:1.5;
+  font-size: 20px;
+}
+.divname{
+  margin-right: 50px;
+}
+.imgdiv{
+  margin-right:20px;
+}
+body{
+  background-color: cornflowerblue;
+}
+
